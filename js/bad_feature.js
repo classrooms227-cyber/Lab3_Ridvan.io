@@ -1,1 +1,0 @@
-echo 'console.log("Bad feature");' > js/bad_feature.js
